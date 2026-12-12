@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tecnologia nas escolas</title>
+<meta name="claude:search" content="Site escolar em português sobre tecnologia na educação. O visitante lê a proposta e explora como computadores, tablets, internet e plataformas digitais são usados nas aulas. Visual inspirado em lousa e marca-texto.">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--fundo:#f5f8fb;--folha:#fff;--tinta:#14243a;--lousa:#1f5c4a;--giz:#f4fbf7;--marca:#ffd84d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--fundo:#101923;--folha:#19242f;--tinta:#e8eef5;--lousa:#174638}}
+:root[data-theme="dark"]{color-scheme:dark;--fundo:#101923;--folha:#19242f;--tinta:#e8eef5;--lousa:#174638}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--fundo);color:var(--tinta);font:18px/1.6 "Atkinson Hyperlegible",Verdana,sans-serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Trebuchet MS",sans-serif;line-height:1.1;margin:0 0 .6em}
+.w{max-width:900px;margin:auto;padding:0 20px}
+nav{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;padding-top:16px;padding-bottom:16px}
+nav a{color:inherit;font-weight:700}
+.lousa{background:var(--lousa);color:var(--giz);border:10px solid #a9784a;border-radius:8px;padding:clamp(24px,6vw,64px)}
+h1{font-size:clamp(2.2rem,7vw,4rem)}
+.lousa p{max-width:34em;margin:0}
+section{padding-top:56px}
+h2{font-size:2rem}
+.abas{display:flex;flex-wrap:wrap;gap:8px}
+button{font:700 1rem "Atkinson Hyperlegible",Verdana,sans-serif;padding:10px 18px;border:2px solid var(--tinta);border-radius:99px;background:transparent;color:var(--tinta);cursor:pointer}
+button[aria-pressed="true"]{background:var(--marca);color:#14243a;border-color:var(--marca)}
+button:focus-visible,a:focus-visible{outline:3px solid #3b82f6;outline-offset:3px}
+.painel{background:var(--folha);border-radius:12px;padding:28px;margin-top:16px}
+.painel p{margin:.4em 0}
+footer{padding-top:48px;padding-bottom:32px}
+</style>
+</head>
+<body>
+<nav class="w"><a href="#inicio">Tecnologia nas escolas</a><a href="#uso">Como é usada</a></nav>
+<main class="w">
+<header class="lousa" id="inicio">
+<h1>A tecnologia está mudando a sala de aula</h1>
+<p>Este site mostra como a tecnologia está transformando as escolas, quais são seus benefícios e desafios e como ela pode melhorar a aprendizagem.</p>
+<p style="margin-top:1em">Há algumas décadas, a aula dependia principalmente do quadro, do caderno e do livro. Hoje, esses materiais dividem espaço com telas, vídeos e atividades on-line. A tecnologia não substitui o professor: ela é uma ferramenta que, quando bem usada, ajuda a ensinar e a aprender.</p>
+</header>
+<section id="uso">
+<h2>Como a tecnologia é usada na educação</h2>
+<p>Ela já faz parte das aulas, das pesquisas e das tarefas. Escolha um recurso para ver como ele ajuda.</p>
+<p>Com esses recursos, um assunto difícil pode ser mostrado de várias formas. O funcionamento do corpo humano, por exemplo, fica mais fácil de entender com uma animação do que apenas com um desenho parado. Os alunos também podem fazer trabalhos em grupo no mesmo arquivo, mesmo estando cada um em sua casa.</p>
+<p>Para dar certo, a escola precisa de equipamentos, internet de boa qualidade e professores preparados. Também é importante que o uso tenha um objetivo claro: a tela deve apoiar a aula, e não apenas ocupar o tempo.</p>
+<div class="abas">
+<button aria-pressed="true" data-i="0">Computadores</button>
+<button aria-pressed="false" data-i="1">Tablets</button>
+<button aria-pressed="false" data-i="2">Internet</button>
+<button aria-pressed="false" data-i="3">Plataformas digitais</button>
+</div>
+<div class="painel" aria-live="polite"><h3 id="t">Computadores</h3><p id="d">São usados para escrever trabalhos, montar apresentações, fazer planilhas e aprender a programar. O laboratório de informática permite que os alunos pratiquem a digitação, organizem arquivos e conheçam programas que serão úteis nos estudos e no trabalho.</p><p><strong>Na prática:</strong> <span id="e">a turma cria slides sobre um tema de Ciências no laboratório de informática.</span></p></div>
+</section>
+</main>
+<footer class="w">Trabalho escolar. Conteúdo criado com apoio de inteligência artificial.</footer>
+<script>
+const dados=[
+["Computadores","São usados para escrever trabalhos, montar apresentações, fazer planilhas e aprender a programar. O laboratório de informática permite que os alunos pratiquem a digitação, organizem arquivos e conheçam programas que serão úteis nos estudos e no trabalho.","a turma cria slides sobre um tema de Ciências no laboratório de informática."],
+["Tablets","São leves e fáceis de levar, e servem para ler livros digitais, desenhar e usar aplicativos educativos. Como têm tela sensível ao toque, são fáceis de usar até pelas crianças menores. Recursos como ampliar as letras e ouvir o texto em voz alta ajudam alunos com dificuldades de visão ou de leitura.","os alunos treinam Matemática com jogos que dão a resposta na hora."],
+["Internet","Dá acesso a textos, vídeos, mapas e bibliotecas, e permite pesquisar além do livro didático. Com ela, a turma pode visitar museus virtualmente, assistir a experiências e acompanhar notícias. É preciso comparar fontes e verificar quem publicou cada informação, pois nem tudo o que está on-line é verdadeiro.","em Geografia, a turma explora cidades usando mapas com imagens de satélite."],
+["Plataformas digitais","Reúnem materiais, atividades e avisos em um só lugar, como o Google Sala de Aula e o Moodle. O aluno pode rever o conteúdo quando precisar e acompanhar os prazos. Para o professor, fica mais fácil organizar as atividades e perceber quais assuntos a turma ainda não entendeu.","o professor publica a tarefa, o aluno entrega on-line e recebe um comentário."]];
+document.querySelectorAll("button").forEach(b=>b.onclick=()=>{
+document.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+const [t,d,e]=dados[b.dataset.i];
+document.getElementById("t").textContent=t;
+document.getElementById("d").textContent=d;
+document.getElementById("e").textContent=e;
+});
+</script>
+</body>
+</html>
